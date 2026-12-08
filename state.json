@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-08T02:49:42.837Z",
+ "checkedAt": "2026-12-08T23:57:01.560Z",
  "models": [
   "gemini-4-argon",
   "gemini-4-carbon",
@@ -23,6 +23,7 @@
   "gemini-omni-1.1-flash",
   "gemini-omni-1.2-flash",
   "gemini-nano-banana-2.1",
+  "gemini-nano-banana-3",
   "gemini-flash-latest",
   "gemini-flash-lite-latest",
   "gemini-omni-flash-preview",
