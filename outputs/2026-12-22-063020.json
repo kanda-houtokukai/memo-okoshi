@@ -1,0 +1,24 @@
+{
+ "at": "2026-12-21T21:30:20.142Z",
+ "case": "hard",
+ "probes": [
+  {
+   "model": "gemini-3.5-flash",
+   "tier": "tested",
+   "result": "busy",
+   "status": 503
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "tier": "emergency",
+   "result": "busy",
+   "status": 503
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "tier": "emergency",
+   "result": "busy",
+   "status": 503
+  }
+ ]
+}
